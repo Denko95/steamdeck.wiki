@@ -7,7 +7,7 @@ Required:
 Optional:
 - External Keyboard
 - External Mouse
-## Instructions:
+## Instructions
 1. Install Splinter Cell: Chaos Theory
 2. Navigate to the Game Library and select Installed
 3. Select Splinter Cell: Chaos Theory
