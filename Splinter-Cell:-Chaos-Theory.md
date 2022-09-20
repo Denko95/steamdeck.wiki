@@ -20,17 +20,18 @@ Optional:
 
 After this step, you can now play Splinter Cell: Chaos Theory without controller issues.
 However, if you want to apply the WidescreenFix to the game instead of playing at its default resolution, follow these steps:
-4. Continuing from Step 3 above, select the Gear icon
+
+4. 4. Continuing from Step 3 above, select the Gear icon
 5. Select Properties...
 6. In the Launch Options field, enter the following:
-WINEDLLOVERRIDES="D3D9,dinput8,msacm32,msvfw32=n,b" gamemoderun %command% -nointro
+1. WINEDLLOVERRIDES="D3D9,dinput8,msacm32,msvfw32=n,b" gamemoderun %command% -nointro
 7. Hold the power button until the Power menu appears
 8. Select Switch to Desktop
 9. In Desktop mode, open a browser and download the WidescreenFix by navigating to https://github.com/ThirteenAG/WidescreenFixesPack/releases/download/scct/SplinterCellChaosTheory.WidescreenFix.zip
 10. Extract the files to
-/home/deck/.local/share/Steam/steamapps/common/Splintercell Chaos Theory/System
+- /home/deck/.local/share/Steam/steamapps/common/Splintercell Chaos Theory/System
 11. Click on the Folders app and navigate to
-/home/deck/.local/share/Steam/steamapps/common/Splintercell Chaos Theory/System/scripts
+- /home/deck/.local/share/Steam/steamapps/common/Splintercell Chaos Theory/System/scripts
 12. Open SplinterCellChaosTheory.WidescreenFix.ini
 13. Change the ResX field from 0 to 1280
 14. Change the ResY field from 0 to 800
